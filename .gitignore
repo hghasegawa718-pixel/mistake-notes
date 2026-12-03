@@ -1,0 +1,6 @@
+*.exe
+*.test
+*.out
+.env
+*.log
+笔记*.txt
